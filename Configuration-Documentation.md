@@ -48,3 +48,5 @@ Other parameters not configurable via the example UI
 
 **solrErrorHandler, solrSuccessHandler, solrNearbyErrorHandler, solrNearbySuccessHandler**
 These functions, if provided, are called while processing the Solr result.  The first two are called while processing standard Solr heatmap results.  The last two are called while processing Solr responses looking for nearby objects (after a mouse click).  
+
+**renderCompleteHandler** Called after processing of Solr heatmap results is complete.
