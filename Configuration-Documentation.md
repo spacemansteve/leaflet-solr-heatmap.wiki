@@ -45,3 +45,6 @@ Popup Sort Fields: If nearby items are being displayed in a popup, in what order
 Other parameters not configurable via the example UI
 
 **maxSampleSize:** The Jenks classifier is the slowest step in rendering Solr results.  Rather than running it on the all the Solr results, it can optionally run on just a subset.  Typically this doesn’t affect the results very much.  The value of maxSampleSize is the maximum number of Solr results to pass to Jenks.  It defaults to running the classifier on all Solr results.  Typically, I set it to 400.  If, for example, Solr return 800 document counts and maxSampleSize was set to 400 then every other Solr count would be passed to Jenks.  Using 400 tends to quickly provide very usable results.
+
+**solrErrorHandler, solrSuccessHandler, solrNearbyErrorHandler, solrNearbySuccessHandler**
+These functions, if provided, are called while processing the Solr result.  The first two are called while processing standard Solr heatmap results.  The last two are called while processing Solr responses looking for nearby objects (after a mouse click).  
