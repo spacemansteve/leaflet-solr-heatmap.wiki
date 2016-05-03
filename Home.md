@@ -1,4 +1,8 @@
 Welcome to the leaflet-solr-heatmap wiki!
 
-Here's the documentation on the [configuration parameters](https://github.com/spacemansteve/leaflet-solr-heatmap/wiki/Configuration-Documentation).
+There's the documentation on:
+
+* [[Configuration Parameters|Configuration-Documentation]]
+
+* [[Angular Integration|Angular-1.5-Wrapper]]
 
