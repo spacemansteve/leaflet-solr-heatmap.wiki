@@ -15,5 +15,19 @@ Once the leafletSolrComponent has been defined, a leaflet map with the heatmap l
 
 Note that the "options" attribute contains a hashtable which holds many values.  
 
+Also note that neither the leaflet-solr-heatmap JavaScript library nor the Angular wrapper includes the needed Leaflet or jQuery libraries.  Currently, the requirements include:
+    `<link rel="stylesheet" href="../bower_components/leaflet/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="../bower_components/leaflet.markerclusterer/dist/MarkerCluster.Default.css" />
+    <link rel='stylesheet' href='style.css' />
+    <script src="../bower_components/leaflet/dist/leaflet.js">
+    <script src="../bower_components/leaflet.markerclusterer/dist/leaflet.markercluster.js">
+    <script src="../bower_components/jquery/dist/jquery.min.js">
+    <script src='../bower_components/geostats/lib/geostats.js'>
+    <script src='../bower_components/heat/simpleheat.js'>
+    <script src='../bower_components/heat/HeatLayer.js'>
+    <script src = "leafletSolrHeatmap.js">
+    <script src = "leafletSolrComponent.js">
+    <script src = "https://ajax.googleapis.com/ajax/libs/angularjs/1.5.2/angular.min.js">`
 
 
