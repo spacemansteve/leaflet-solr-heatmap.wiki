@@ -39,14 +39,16 @@ The popupFields variable is passed to the L.solrHeatmap in the options argument 
 
 What if you wanted to display the title field as a link that included the doi?  Since the custom field formatter is passed the entire Solr record, the title field’s custom field formatter could access the doi field value to create a link for the title.  What if the custom field formatter isn’t flexible enough?  You can set the field list to a function that will format the entire Solr document.
 
-Popup Sort Fields: If nearby items are being displayed in a popup, in what order should they be displayed?  If this field is set, items are sorted by it in descending order.  If this field isn’t set, a default scoring is applied in the Solr query.  If the nearby field type is RPT, closest items are listed first.  If the nearby field type type is BBox, documents with the largest intersection to the map are listed first.  
+**Popup Sort Fields:** If nearby items are being displayed in a popup, in what order should they be displayed?  If this field is set, items are sorted by it in descending order.  If this field isn’t set, a default scoring is applied in the Solr query.  If the nearby field type is RPT, closest items are listed first.  If the nearby field type type is BBox, documents with the largest intersection to the map are listed first.  
 
 
 Other parameters not configurable via the example UI
 
 **maxSampleSize:** The Jenks classifier is the slowest step in rendering Solr results.  Rather than running it on the all the Solr results, it can optionally run on just a subset.  Typically this doesn’t affect the results very much.  The value of maxSampleSize is the maximum number of Solr results to pass to Jenks.  It defaults to running the classifier on all Solr results.  Typically, I set it to 400.  If, for example, Solr return 800 document counts and maxSampleSize was set to 400 then every other Solr count would be passed to Jenks.  Using 400 tends to quickly provide very usable results.
 
-**solrErrorHandler, solrSuccessHandler, solrNearbyErrorHandler, solrNearbySuccessHandler**
+**solrErrorHandler, solrSuccessHandler, solrNearbyErrorHandler, solrNearbySuccessHandler:**
 These functions, if provided, are called while processing the Solr result.  The first two are called while processing standard Solr heatmap results.  The last two are called while processing Solr responses looking for nearby objects (after a mouse click).  
 
-**renderCompleteHandler** Called after processing of Solr heatmap results is complete.
+**renderCompleteHandler:** Called after processing of Solr heatmap results is complete.
+
+**popupHighlight:** A boolean, when true mouseover highlighting is added to items in the popup list of nearby items.  This includes setting the background color of the item and drawing its bounding box on the map.
