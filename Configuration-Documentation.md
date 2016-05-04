@@ -52,3 +52,5 @@ These functions, if provided, are called while processing the Solr result.  The 
 **renderCompleteHandler:** Called after processing of Solr heatmap results is complete.
 
 **popupHighlight:** A boolean, when true mouseover highlighting is added to items in the popup list of nearby items.  This includes setting the background color of the item and drawing its bounding box on the map.
+
+**showGlobalResults** put a popup in the lower left corner results from the entire map.  This variable may be renamed, Global probably shouldn't be in it.
