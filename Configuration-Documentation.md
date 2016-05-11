@@ -37,7 +37,8 @@ var popupFields = [‘title’, [‘doi’, function(doc){return doiLinker(doc);
 
 The popupFields variable is passed to the L.solrHeatmap in the options argument along with the rest of your configuration parameters.
 
-What if you wanted to display the title field as a link that included the doi?  Since the custom field formatter is passed the entire Solr record, the title field’s custom field formatter could access the doi field value to create a link for the title.  What if the custom field formatter isn’t flexible enough?  You can set the field list to a function that will format the entire Solr document.
+What if you wanted to display the title field as a link that included the doi?  Since the custom field formatter is passed the entire Solr record, the title field’s custom field formatter could access the doi field value to create a link for the title.  What if the custom field formatter isn’t flexible enough?  You can set popupDisplay to a function.  The function takes three arguments: the entire Solr response, the location of the click and the solr heatmap layer object.  This function can display the results in another div, use a jQuery popup window, etc.
+
 
 **Popup Sort Fields:** If nearby items are being displayed in a popup, in what order should they be displayed?  If this field is set, items are sorted by it in descending order.  If this field isn’t set, a default scoring is applied in the Solr query.  If the nearby field type is RPT, closest items are listed first.  If the nearby field type type is BBox, documents with the largest intersection to the map are listed first.  
 
